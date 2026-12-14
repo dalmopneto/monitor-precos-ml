@@ -1,0 +1,14 @@
+# credenciais reais (use config.exemplo.json como modelo)
+config.json
+# anotações internas
+PROGRESSO.md
+# Python
+__pycache__/
+*.pyc
+# dados locais, caso pasta_dados aponte para cá
+*.db
+*.log
+token.json
+# Google Drive / Windows
+desktop.ini
+*.tmp

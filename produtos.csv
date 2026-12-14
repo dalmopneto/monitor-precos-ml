@@ -1,0 +1,4 @@
+﻿# Um produto por linha. Cole o link do anúncio ou da página do produto no Mercado Livre.
+# "apelido" e "preco_alvo" são opcionais. Centavos com vírgula ou ponto (ex.: 1299,90).
+# Linhas que começam com # são ignoradas.
+link;apelido;preco_alvo
